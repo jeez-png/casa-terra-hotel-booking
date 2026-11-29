@@ -1,0 +1,18 @@
+DEMO DATABASE IMPORT — READ FIRST
+
+Fresh installation:
+1. Create an empty database named hotel_booking1.
+2. Import database/hotel_booking1.sql.
+3. Create your own admin account through the setup page.
+
+The full SQL file includes six fictional demo bookings with generic guest names
+and placeholder contact and identity details. It does not include admin or guest
+login accounts.
+
+Existing demo database only:
+1. Back up the database first.
+2. Import database/reset_and_seed_demo_bookings.sql.
+
+The reset script deletes existing booking-related records before inserting the
+demo bookings. Use it only with a disposable demo database, never with a live
+hotel database.

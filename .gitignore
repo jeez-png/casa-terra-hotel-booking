@@ -1,0 +1,11 @@
+﻿*.ibd
+*.frm
+*.rar
+*.zip
+*.sql.bak
+*.sql.gz
+.env
+.env.*
+!.env.example
+config/db.local.php
+
